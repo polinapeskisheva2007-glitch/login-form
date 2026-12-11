@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <p>Личный кабинет</p>
+    </header>
+    <main>
+      <div class="login-panel">
+        <h1>Вход в аккаунт</h1>
+        <form>
+          <div class="field">
+            <label for="email">Электронная почта</label>
+            <input
+              id="email"
+              name="email"
+              type="email"
+              autocomplete="username"
+            />
+          </div>
+
+          <div class="field">
+            <label for="password">Пароль</label>
+            <div class="password-box">
+              <input
+                id="password"
+                name="password"
+                type="password"
+                autocomplete="current-password"
+              />
+
+              <button
+                id="toggle-password"
+                type="button"
+                aria-label="Показать пароль"
+              >
+                <svg
+                  class="lash-eye"
+                  width="26"
+                  height="26"
+                  viewBox="0 0 32 32"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  aria-hidden="true"
+                >
+                  <g class="eye-open">
+                    <path d="M3 17 Q16 2 29 17 Q16 30 3 17Z" />
+                    <circle cx="16" cy="16.5" r="3" fill="currentColor" />
+                    <path d="M8 12.5 L6 9 M16 9.5 V5.5 M24 12.5 L26 9" />
+                  </g>
+                  <g class="eye-closed">
+                    <path d="M3 15 Q16 26 29 15" />
+                    <path d="M8 18.5 L5.5 22 M16 20.5 V25 M24 18.5 L26.5 22" />
+                  </g>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <label for="remember">
+            <input id="remember" name="remember" type="checkbox" />
+            Сохранять сессию
+          </label>
+
+          <button type="submit">Войти</button>
+
+          <div class="social-buttons">
+            <button type="button">Войти через Telegram</button>
+            <button type="button">Войти через GitHub</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="welcome-panel">
+        <div class="welcome-copy">
+          <h2>Твой<br />кабинет</h2>
+          <p id="login-message" role="status"></p>
+        </div>
+      </div>
+    </main>
+    <footer>
+      <p>Форма авторизации</p>
+    </footer>
+    <script src="./script.js"></script>
+  </body>
+</html>
